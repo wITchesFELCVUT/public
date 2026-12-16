@@ -4,8 +4,8 @@ wITches jsou studentská skupina, působící na FEL ČVUT.
 
 ## Lidé navržení do představenstva
 
-![Tra My (Míša) Vu Ngujen](https://api.witches.fel.cvut.cz:28443/api-service/v1/member/photo/5a8b359a-79eb-490d-9ced-0437e7ee83c3?width=100)\
-**Tra My (Míša) Vu Ngujen**
+![Tra My (Míša) Vu Nguyen](https://api.witches.fel.cvut.cz:28443/api-service/v1/member/photo/5a8b359a-79eb-490d-9ced-0437e7ee83c3?width=100)\
+**Tra My (Míša) Vu Nguyen**
 
 ![Alice Hanáková](https://api.witches.fel.cvut.cz:28443/api-service/v1/member/photo/4152a1d5-a258-49c5-90cc-1e51c9dbc931?width=100)\
 **Alice Hanáková**
